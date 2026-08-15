@@ -1,0 +1,10 @@
+/* ---------- Arabic / RTL ---------- */
+html[dir="rtl"] body{font-family:'Cairo',sans-serif;font-weight:400;}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,html[dir="rtl"] h4{font-family:'Cairo',sans-serif;font-weight:700;}
+html[dir="rtl"] .eyebrow{letter-spacing:0;font-weight:600;}
+html[dir="rtl"] .hero-sub, html[dir="rtl"] .story-copy p, html[dir="rtl"] .section-head p{line-height:1.9;}
+/* Flex/Grid layouts mirror automatically with dir="rtl" — only the
+   off-canvas mobile menu (positioned with physical left/right) needs help. */
+html[dir="rtl"] #mobile-menu{right:auto;left:0;transform:translateX(-100%);box-shadow:20px 0 60px rgba(123,63,0,.15);}
+html[dir="rtl"] #mobile-menu.open{transform:translateX(0);}
+html[dir="rtl"] .nav-links a::after{left:auto;right:0;}

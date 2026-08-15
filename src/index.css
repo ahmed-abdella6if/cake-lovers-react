@@ -1,0 +1,11 @@
+/* Cake Lovers — global stylesheet.
+   Split by area (same visual identity as the original single-file site,
+   just organized so each component's styles are easy to find). */
+@import './styles/base.css';
+@import './styles/nav.css';
+@import './styles/hero.css';
+@import './styles/story.css';
+@import './styles/sections.css';
+@import './styles/footer.css';
+@import './styles/rtl.css';
+@import './styles/responsive.css';

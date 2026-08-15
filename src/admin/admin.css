@@ -1,0 +1,33 @@
+.admin-placeholder{
+  min-height:100vh;
+  display:flex;align-items:center;justify-content:center;
+  background:#1c1f26;
+  font-family:'Poppins',sans-serif;
+  padding:2rem;
+}
+.admin-placeholder-card{
+  max-width:440px;
+  background:#262a34;
+  border-radius:18px;
+  padding:2.4rem;
+  color:#e6e8ee;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.5);
+}
+.admin-placeholder-card h1{
+  font-family:'Playfair Display',serif;
+  font-size:1.6rem;
+  margin-bottom:.9rem;
+  color:#fff;
+}
+.admin-placeholder-card p{
+  font-size:.92rem;
+  line-height:1.7;
+  color:#aab0bd;
+  margin-bottom:1.6rem;
+}
+.admin-placeholder-card a{
+  color:#ff8fa3;
+  font-size:.88rem;
+  text-decoration:none;
+}
+.admin-placeholder-card a:hover{text-decoration:underline;}

@@ -1,0 +1,36 @@
+/* ---------- Responsive ---------- */
+@media (max-width:980px){
+  .story-grid{grid-template-columns:1fr;gap:2.4rem;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .cat-grid{grid-template-columns:repeat(2,1fr);}
+  .fresh-grid{grid-template-columns:repeat(2,1fr);}
+  .cookie-grid{grid-template-columns:repeat(2,1fr);}
+  .masonry{column-count:2;}
+  .footer-content{grid-template-columns:1fr 1fr;}
+  .deco-steps{margin-top:1.4rem;gap:.8rem;}
+}
+@media (max-width:680px){
+  .nav-links{display:none;}
+  .burger{display:block;padding:12px;margin:-12px;}
+  .card-grid,.cat-grid,.fresh-grid,.cookie-grid{grid-template-columns:1fr;}
+  .masonry{column-count:1;}
+  .footer-content{grid-template-columns:1fr;}
+  .table-top{gap:1.4rem;}
+  .cake-stage{height:340px;}
+  .lang-toggle{display:none;} /* shown in the mobile menu instead */
+  .lang-toggle button{padding:.55rem .9rem;}
+  #mobile-menu .lang-toggle{display:flex;}
+  .deco-steps li{padding:.8rem 1rem;font-size:.86rem;}
+  .btn{padding:.9rem 1.7rem;} /* keep CTAs comfortably tappable */
+  .add-btn{width:44px;height:44px;}
+  #footer-contact .footer-content ul li a{display:inline-block;padding:.15rem 0;}
+}
+@media (max-width:420px){
+  .wrap{padding:0 5.2vw;}
+  h1.hero-title{font-size:clamp(2.1rem,8.6vw,2.6rem);}
+  .cake-stage{height:300px;}
+  .story{padding:5.5rem 0;}
+  #bestsellers,#categories,#fresh,#gallery,#testimonials{padding:5rem 0;}
+  .section-head{margin-bottom:2.2rem;}
+  .oven{width:230px;height:250px;}
+}
